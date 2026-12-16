@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PersamaanGas_50426485_LukmanHakim</title>
+<meta name="claude:search" content="Website presentasi interaktif tentang persamaan gas: teori hukum gas, simulasi partikel, contoh soal dengan pembahasan, dan kuis.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef4f8;--card:#fff;--ink:#132a3e;--blue:#0b6e99;--hot:#c2410c;--line:#c5d8e4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1e2b;--card:#172b3c;--ink:#e6f1f7;--blue:#63c3ea;--hot:#ff9a5c;--line:#31495c}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1e2b;--card:#172b3c;--ink:#e6f1f7;--blue:#63c3ea;--hot:#ff9a5c;--line:#31495c}
+:root{padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:2;background:var(--card);border-bottom:2px solid var(--line);display:flex;gap:18px;overflow-x:auto;padding:12px 16px;white-space:nowrap}
+header a{text-decoration:none;font-weight:700}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:20px 16px 60px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,8vw,4rem);margin:.2em 0;color:var(--blue)}
+h2{font-size:2rem;border-bottom:4px solid var(--blue);padding-bottom:6px}
+section{display:none}section.on{display:block}
+.box,details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;color:var(--blue)}
+button,.btn{font:inherit;cursor:pointer;background:var(--card);color:var(--ink);border:2px solid var(--blue);border-radius:30px;padding:8px 18px;text-decoration:none;display:inline-block;margin:4px 0}
+button:hover,.btn:hover{background:var(--blue);color:var(--card)}
+#menu button{display:block;width:100%;text-align:left;border-radius:12px;padding:14px 18px}
+.rumus{font:800 1.5rem "Bricolage Grotesque",sans-serif;text-align:center;color:var(--hot);margin:6px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}
+canvas,svg{max-width:100%;height:auto}canvas{width:100%;background:var(--card);border:3px solid var(--line);border-radius:8px}
+label{display:block}input[type=range]{width:100%}
+a{color:var(--blue)}
+:root,:root[data-theme=light],:root[data-theme=dark],:root:not([data-theme=light]){color-scheme:dark;--bg:#060a18;--card:#0f172e;--ink:#e8efff;--blue:#5ee7ff;--hot:#ffb86b;--line:#26355f}
+body{background:radial-gradient(circle at 50% 0,#17265a,var(--bg) 60%) fixed var(--bg);min-height:100vh}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;border:0;background:none;pointer-events:none}
+main{max-width:960px;padding-bottom:110px}
+header{background:#080d1ff2}
+header a.aktif{color:var(--ink);border-bottom:3px solid var(--blue)}
+.box,details,#menu button{background:#0f172ecc;box-shadow:0 0 24px #5ee7ff14}
+#menu.on{text-align:center;padding-top:5vh}
+#menu h1{font-size:clamp(3rem,13vw,6.5rem);text-shadow:0 0 40px #5ee7ff88}
+#nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:20px}
+#pager{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;gap:12px;align-items:center;background:#080d1f;border:1px solid var(--line);border-radius:40px;padding:4px 10px;white-space:nowrap}
+</style>
+</head>
+<body><header><a href="#menu">Beranda</a><a href="#pendahuluan">Pendahuluan</a><a href="#teori">Teori</a><a href="#simulasi">Simulasi</a><a href="#soal">Contoh soal</a><a href="#kuis">Kuis</a><a href="#kesimpulan">Kesimpulan</a></header><main>
+
+<section id="menu" class="on">
+<h1>Persamaan Gas</h1>
+<p>Bagaimana tekanan, volume, suhu, dan jumlah zat saling memengaruhi.</p>
+<div class="box"><b>Nama:</b> Lukman Hakim<br><b>NPM:</b> 50426485<br><b>Kelas:</b> <span id="kelas"></span><br>Teknik Informatika</div>
+<nav id="nav"></nav>
+</section>
+
+<section id="pendahuluan">
+<h2>1. Pendahuluan</h2>
+<h3>Gas di sekitar kita</h3>
+<p>Klik tiap contoh untuk penjelasannya.</p>
+<details><summary>🚗 Ban kendaraan</summary>Setelah perjalanan jauh, udara dalam ban memanas sehingga tekanannya naik.</details>
+<details><summary>🎈 Balon udara</summary>Udara yang dipanaskan memuai, massa jenisnya turun, dan balon terangkat.</details>
+<details><summary>🔥 Tabung LPG</summary>Gas ditekan hingga sebagian besar mencair agar muat banyak. Tabung tidak boleh kena panas berlebih.</details>
+<details><summary>🍲 Panci presto</summary>Uap terperangkap menaikkan tekanan, titik didih air ikut naik, masakan cepat empuk.</details>
+<h3>Tokoh hukum gas</h3>
+<div class="scroll"><table>
+<tr><th>Tokoh</th><th>Kontribusi</th></tr>
+<tr><td>Robert Boyle (1627–1691)</td><td>1662: hubungan tekanan dan volume</td></tr>
+<tr><td>Jacques Charles (1746–1823)</td><td>±1787: hubungan volume dan suhu</td></tr>
+<tr><td>Joseph Gay-Lussac (1778–1850)</td><td>1802: pemuaian gas; namanya dipakai untuk hukum tekanan–suhu</td></tr>
+<tr><td>Amedeo Avogadro (1776–1856)</td><td>1811: volume sama berisi jumlah molekul sama (P, T sama)</td></tr>
+</table></div>
+<h3>Tujuan pembelajaran</h3>
+<ul><li>Mengenal besaran gas dan konversi satuannya.</li><li>Memahami dan menerapkan hukum-hukum gas serta PV = nRT.</li><li>Menjelaskan perilaku partikel lewat simulasi.</li></ul>
+</section>
+
+<section id="teori">
+<h2>2. Teori</h2>
+<div class="scroll"><table>
+<tr><th>Besaran</th><th>Satuan</th><th>Konversi</th></tr>
+<tr><td>Tekanan P</td><td>atm, Pa, mmHg</td><td>1 atm = 101.325 Pa = 760 mmHg</td></tr>
+<tr><td>Volume V</td><td>L, m³</td><td>1 m³ = 1.000 L</td></tr>
+<tr><td>Suhu T</td><td>K</td><td>K = °C + 273 (tepatnya 273,15)</td></tr>
+<tr><td>Jumlah zat n</td><td>mol</td><td>n = massa ÷ massa molar</td></tr>
+</table></div>
+<div id="hukum"></div>
+<div class="box"><h3>Hukum gas gabungan</h3><div class="rumus">P₁V₁ / T₁ = P₂V₂ / T₂</div>Menggabungkan tiga hukum di atas untuk jumlah gas tetap.</div>
+<div class="box"><h3>Avogadro dan gas ideal</h3><div class="rumus">V₁ / n₁ = V₂ / n₂</div><div class="rumus">PV = nRT</div>
+R = 0,082 L·atm/mol·K = 8,314 J/mol·K = 62,36 L·mmHg/mol·K</div>
+<h3>Gas ideal dan gas nyata</h3>
+<div class="scroll"><table><tr><th>Gas ideal</th><th>Gas nyata</th></tr><tr><td>Volume partikel diabaikan</td><td>Partikel punya volume</td></tr><tr><td>Tidak ada gaya antarpartikel</td><td>Ada gaya tarik-menarik</td></tr><tr><td>Model teoretis</td><td>Menyimpang pada tekanan tinggi dan suhu rendah</td></tr></table></div>
+<details><summary>Persamaan van der Waals</summary><div class="rumus">(P + an²/V²)(V − nb) = nRT</div><b>a</b> mengoreksi gaya tarik antarpartikel; <b>b</b> mengoreksi volume partikel.</details>
+</section>
+
+<section id="simulasi">
+<h2>3. Simulasi partikel gas</h2>
+<p>Geser suhu, volume, atau jumlah mol, lalu amati gerak partikel dan tekanannya. Simulasi ini dibuat sendiri dengan JavaScript.</p>
+<canvas id="c" width="600" height="300" aria-label="Animasi partikel gas"></canvas>
+<div class="rumus" id="P" aria-live="polite"></div>
+<label>Suhu: <b id="vT"></b> K<input type="range" id="T" min="100" max="600" value="300"></label>
+<label>Volume: <b id="vV"></b> L<input type="range" id="V" min="5" max="30" value="20"></label>
+<label>Jumlah zat: <b id="vn"></b> mol<input type="range" id="n" min="0.5" max="3" step="0.5" value="1"></label>
+<div class="box"><b>Hasil pengamatan</b><ul><li>Suhu naik: partikel lebih cepat, tumbukan lebih kuat dan sering, tekanan naik.</li><li>Volume turun: ruang menyempit, tumbukan lebih sering, tekanan naik.</li><li>Mol bertambah: partikel lebih banyak, tekanan naik.</li></ul>Tekanan dihitung dengan P = nRT/V; animasinya adalah model visual yang disederhanakan.</div>
+<a class="btn" href="https://phet.colorado.edu/en/simulations/gas-properties" target="_blank" rel="noopener">Buka PhET Gas Properties</a>
+</section>
+
+<section id="soal"><h2>4. Contoh soal</h2><p>Coba kerjakan dulu, lalu buka pembahasannya.</p><div id="daftar"></div></section>
+
+<section id="kuis"><h2>5. Kuis</h2><div id="q"></div><div class="rumus" id="skor" aria-live="polite"></div><button id="ulang">Ulangi kuis</button></section>
+
+<section id="kesimpulan">
+<h2>6. Kesimpulan</h2>
+<div class="scroll"><table><tr><th>Hukum</th><th>Yang tetap</th><th>Rumus</th></tr>
+<tr><td>Boyle</td><td>T, n</td><td>P₁V₁ = P₂V₂</td></tr><tr><td>Charles</td><td>P, n</td><td>V₁/T₁ = V₂/T₂</td></tr><tr><td>Gay-Lussac</td><td>V, n</td><td>P₁/T₁ = P₂/T₂</td></tr><tr><td>Gabungan</td><td>n</td><td>P₁V₁/T₁ = P₂V₂/T₂</td></tr><tr><td>Avogadro</td><td>P, T</td><td>V₁/n₁ = V₂/n₂</td></tr><tr><td>Gas ideal</td><td>R</td><td>PV = nRT</td></tr></table></div>
+<h3>Kaitan dengan Informatika</h3>
+<ul><li><b>Program:</b> kalkulator dan simulasi gas seperti di presentasi ini.</li><li><b>IoT:</b> sensor tekanan dan suhu, misalnya pemantau tekanan ban.</li><li><b>Prakiraan cuaca:</b> model komputer atmosfer memakai persamaan keadaan gas.</li><li><b>Game:</b> physics engine dapat memodelkan balon, asap, atau ledakan.</li></ul>
+<h3>Daftar pustaka</h3>
+<ol><li>Flowers, P. dkk. (2019). <a href="https://openstax.org/details/books/chemistry-2e" target="_blank" rel="noopener">Chemistry 2e</a>. OpenStax.</li><li>Chang, R. <i>Chemistry</i>. McGraw-Hill.</li><li>Petrucci, R. H. dkk. <i>General Chemistry: Principles and Modern Applications</i>. Pearson.</li><li>PhET. <a href="https://phet.colorado.edu/en/simulations/gas-properties" target="_blank" rel="noopener">Gas Properties</a>. University of Colorado Boulder.</li></ol>
+</section>
+</main>
+<script>
+const KELAS="1IA01";
+const $=id=>document.getElementById(id);
+$('kelas').textContent=KELAS;
+const bagian=['Pendahuluan','Teori','Simulasi','Soal','Kuis','Kesimpulan'];
+bagian.forEach((b,i)=>{const id=b.toLowerCase();
+$('nav').innerHTML+=`<button onclick="location.hash='${id}'">${i+1}. ${i==3?'Contoh soal':b}</button>`;
+const next=bagian[i+1];
+$(id).insertAdjacentHTML('afterbegin','<button onclick="location.hash=\'menu\'">Kembali ke menu</button>');
+if(next)$(id).insertAdjacentHTML('beforeend',`<p><button onclick="location.hash='${next.toLowerCase()}'">Lanjut ke ${next}</button></p>`)});
+function show(){const h=location.hash.slice(1)||'menu';document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==h));scrollTo(0,0)}
+onhashchange=show;show();
+
+function grafik(f,x,y){let p='';for(let i=40;i<=280;i+=8){const t=(i-40)/240;p+=`${i},${170-150*f(t)} `}
+return `<svg viewBox="0 0 300 200" width="300" role="img" aria-label="Grafik ${y} terhadap ${x}"><path d="M40 10V170H290" fill="none" stroke="currentColor"/><polyline points="${p}" fill="none" stroke="var(--hot)" stroke-width="4"/><g fill="currentColor"><text x="160" y="194">${x}</text><text x="14" y="90">${y}</text></g></svg>`}
+[['Boyle','P₁V₁ = P₂V₂','Suhu tetap: volume diperkecil, tekanan naik.',t=>.2/(t+.2),'V','P'],
+['Charles','V₁ / T₁ = V₂ / T₂','Tekanan tetap: volume sebanding dengan suhu Kelvin.',t=>t,'T (K)','V'],
+['Gay-Lussac','P₁ / T₁ = P₂ / T₂','Volume tetap: tekanan sebanding dengan suhu Kelvin.',t=>t,'T (K)','P']]
+.forEach(h=>$('hukum').innerHTML+=`<div class="box"><h3>Hukum ${h[0]}</h3><div class="rumus">${h[1]}</div>${h[2]}<br>${grafik(h[3],h[4],h[5])}</div>`);
+
+// [jenis, soal, diketahui, ditanya, rumus, langkah, jawaban]
+[['Konversi satuan','Gas bersuhu 27 °C dan bertekanan 1,5 atm. Nyatakan dalam K dan Pa.','t = 27 °C; P = 1,5 atm','T (K) dan P (Pa)','T = t + 273; 1 atm = 101.325 Pa','T = 27 + 273 = 300 K. P = 1,5 × 101.325 = 151.987,5 Pa','300 K dan ≈ 1,52 × 10⁵ Pa'],
+['Boyle','Gas 6 L bertekanan 1 atm ditekan hingga 3 atm pada suhu tetap. Berapa volumenya?','V₁ = 6 L; P₁ = 1 atm; P₂ = 3 atm','V₂','P₁V₁ = P₂V₂','V₂ = (1 × 6) / 3','2 L'],
+['Boyle','Udara dalam suntikan 500 mL bertekanan 120 kPa dimampatkan menjadi 200 mL. Berapa tekanannya?','V₁ = 500 mL; P₁ = 120 kPa; V₂ = 200 mL','P₂','P₁V₁ = P₂V₂','P₂ = (120 × 500) / 200','300 kPa'],
+['Charles','Balon 3 L pada 27 °C dipanaskan ke 127 °C dengan tekanan tetap. Berapa volumenya?','V₁ = 3 L; T₁ = 300 K; T₂ = 400 K','V₂','V₁/T₁ = V₂/T₂','V₂ = (3 × 400) / 300','4 L'],
+['Charles','Gas 2,5 L pada 250 K memuai menjadi 3,5 L pada tekanan tetap. Berapa suhu akhirnya?','V₁ = 2,5 L; T₁ = 250 K; V₂ = 3,5 L','T₂','V₁/T₁ = V₂/T₂','T₂ = (3,5 × 250) / 2,5','350 K (77 °C)'],
+['Gay-Lussac','Tabung kaku berisi gas 2 atm pada 27 °C dipanaskan ke 87 °C. Berapa tekanannya?','P₁ = 2 atm; T₁ = 300 K; T₂ = 360 K','P₂','P₁/T₁ = P₂/T₂','P₂ = (2 × 360) / 300','2,4 atm'],
+['Gas gabungan','Gas 10 L (1 atm, 300 K) diubah menjadi 2 atm dan 360 K. Berapa volumenya?','P₁ = 1 atm; V₁ = 10 L; T₁ = 300 K; P₂ = 2 atm; T₂ = 360 K','V₂','P₁V₁/T₁ = P₂V₂/T₂','V₂ = (1 × 10 × 360) / (300 × 2)','6 L'],
+['Gas ideal','2 mol gas berada dalam wadah 8,2 L pada 300 K. Berapa tekanannya?','n = 2 mol; V = 8,2 L; T = 300 K; R = 0,082','P','P = nRT/V','P = (2 × 0,082 × 300) / 8,2','6 atm'],
+['Gas ideal','Tabung 12 L berisi O₂ bertekanan 4,1 atm pada 27 °C. Berapa massa O₂? (Mr = 32)','P = 4,1 atm; V = 12 L; T = 300 K; R = 0,082','massa O₂','n = PV/RT; massa = n × Mr','n = (4,1 × 12) / (0,082 × 300) = 2 mol. Massa = 2 × 32','64 g'],
+['Penerapan: ban motor','Tekanan absolut ban 3,0 atm pada 27 °C. Setelah perjalanan suhunya 47 °C. Volume dianggap tetap. Berapa tekanan absolutnya?','P₁ = 3,0 atm; T₁ = 300 K; T₂ = 320 K','P₂','P₁/T₁ = P₂/T₂','P₂ = (3,0 × 320) / 300','3,2 atm (terbaca sekitar 2,2 atm pada alat ukur ban)']]
+.forEach((s,i)=>$('daftar').innerHTML+=`<div class="box"><b>Soal ${i+1} (${s[0]})</b><br>${s[1]}<details><summary>Lihat Pembahasan</summary><b>Diketahui:</b> ${s[2]}<br><b>Ditanya:</b> ${s[3]}<br><b>Rumus:</b> ${s[4]}<br><b>Penyelesaian:</b> ${s[5]}<br><b>Jawaban: ${s[6]}</b></details></div>`);
+
+// opsi pertama = benar
+const K=[['Hukum Boyle berlaku saat besaran apa yang tetap?',['Suhu','Tekanan','Volume']],
+['Suhu 127 °C sama dengan …',['400 K','127 K','146 K']],
+['Pada volume tetap, jika suhu Kelvin menjadi 2 kali, tekanan …',['Menjadi 2 kali','Menjadi setengah','Tetap']],
+['Gas 4 L pada 2 atm ditekan menjadi 8 atm (T tetap). Volumenya …',['1 L','16 L','2 L']],
+['1 mol gas ideal, T = 300 K, V = 24,6 L. Tekanannya …',['1 atm','2 atm','0,5 atm']],
+['Gas nyata paling menyimpang dari gas ideal pada …',['Tekanan tinggi, suhu rendah','Tekanan rendah, suhu tinggi','Volume sangat besar']]];
+let benar=0,jawab=0;
+function kuis(){benar=jawab=0;$('skor').textContent='';$('q').innerHTML='';
+K.forEach(([t,o],i)=>{const d=document.createElement('div');d.className='box';d.innerHTML=`<b>${i+1}. ${t}</b><br>`;const f=document.createElement('p');
+o.map(x=>[Math.random(),x]).sort().forEach(([,x])=>{const b=document.createElement('button');b.textContent=x;b.onclick=()=>{const ok=x==o[0];d.querySelectorAll('button').forEach(e=>e.disabled=true);f.textContent=ok?'✅ Benar':'❌ Salah. Jawaban: '+o[0];jawab++;benar+=ok;if(jawab==K.length)$('skor').textContent=`Skor: ${Math.round(benar/K.length*100)} (${benar}/${K.length})`};d.append(b,' ')});
+d.append(f);$('q').append(d)})}
+$('ulang').onclick=kuis;kuis();
+
+const c=$('c'),g=c.getContext('2d'),dots=Array.from({length:90},()=>{const a=Math.random()*6.28;return{x:Math.random(),y:Math.random(),dx:Math.cos(a),dy:Math.sin(a)}});
+function loop(){const T=+$('T').value,V=+$('V').value,n=+$('n').value,w=600*V/30,v=Math.sqrt(T/300)*3;
+$('vT').textContent=T;$('vV').textContent=V;$('vn').textContent=n;
+const p='P = '+(n*.082*T/V).toFixed(2).replace('.',',')+' atm';if($('P').textContent!=p)$('P').textContent=p;
+g.clearRect(0,0,600,300);g.fillStyle='#8884';g.fillRect(w,0,600-w,300);g.fillStyle=T>350?'#e8590c':'#1c8ac0';
+dots.slice(0,n*30).forEach(d=>{d.x+=d.dx*v/w;d.y+=d.dy*v/300;if(d.x<0||d.x>1){d.dx*=-1;d.x=Math.max(0,Math.min(1,d.x))}if(d.y<0||d.y>1){d.dy*=-1;d.y=Math.max(0,Math.min(1,d.y))}
+g.beginPath();g.arc(5+d.x*(w-10),5+d.y*290,5,0,7);g.fill()});requestAnimationFrame(loop)}
+loop();
+
+document.body.insertAdjacentHTML('beforeend','<canvas id="bg" aria-hidden="true"></canvas><div id="pager"><button id="prev" aria-label="Sebelumnya">‹</button><span id="hal"></span><button id="next" aria-label="Berikutnya">›</button></div>');
+const urut=[...document.querySelectorAll('section')].map(s=>s.id);
+const kini=()=>Math.max(0,urut.indexOf(location.hash.slice(1)));
+function pindah(d){location.hash=urut[Math.min(urut.length-1,Math.max(0,kini()+d))]}
+function tandai(){$('hal').textContent=(kini()+1)+' / '+urut.length;document.querySelectorAll('header a').forEach(a=>a.classList.toggle('aktif',a.hash=='#'+urut[kini()]))}
+$('prev').onclick=()=>pindah(-1);$('next').onclick=()=>pindah(1);
+addEventListener('hashchange',tandai);tandai();
+addEventListener('keydown',e=>{if(e.target.tagName=='INPUT')return;if(e.key=='ArrowRight')pindah(1);if(e.key=='ArrowLeft')pindah(-1)});
+const b=$('bg'),h=b.getContext('2d'),titik=Array.from({length:50},()=>[Math.random(),Math.random(),Math.random()-.5,Math.random()-.5,1+Math.random()*3]);
+const diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function latar(){b.width=innerWidth;b.height=innerHeight;h.fillStyle='#5ee7ff55';titik.forEach(t=>{t[0]=(t[0]+t[2]/1500+1)%1;t[1]=(t[1]+t[3]/1500+1)%1;h.beginPath();h.arc(t[0]*b.width,t[1]*b.height,t[4],0,7);h.fill()});if(!diam)requestAnimationFrame(latar)}
+latar();
+</script>
+</body>
+</html>
